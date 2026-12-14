@@ -73,10 +73,10 @@
 						if (event.currentTarget.checked) endringerUtenKrav = false;
 					}}
 				/>
-				<label for="okonomi" class="ds-label" data-weight="regular"
-					>Databasen er et økonomi- eller hjelpesystem, så overfør endringslogger (DML, DCL og DDL)
-					til GAAL</label
-				>
+				<label for="okonomi" class="ds-label" data-weight="regular">
+					Databasen er et økonomi- eller hjelpesystem, så overfør endringslogger (DML, DCL og DDL)
+					til GAAL
+				</label>
 			</ds-field>
 			<ds-field class="ds-field">
 				<input
@@ -91,10 +91,10 @@
 						if (event.currentTarget.checked) endringerUtenKrav = false;
 					}}
 				/>
-				<label for="arkivforskrift" class="ds-label" data-weight="regular"
-					>Databasen skal forvaltes som arkiv etter arkivforskrifta § 5, så overfør endringslogger
-					(DML, DCL og DDL) til GAAL</label
-				>
+				<label for="arkivforskrift" class="ds-label" data-weight="regular">
+					Databasen skal forvaltes som arkiv etter arkivforskrifta § 5, så overfør endringslogger
+					(DML, DCL og DDL) til GAAL
+				</label>
 			</ds-field>
 			<ds-field class="ds-field">
 				<input
@@ -112,10 +112,10 @@
 						}
 					}}
 				/>
-				<label for="endringerUtenKrav" class="ds-label" data-weight="regular"
-					>Databasen må <b>ikke</b> følge økonomireglementet/arkivforskrifta, men overfør endringslogger
-					(DML, DCL og DDL) til GAAL</label
-				>
+				<label for="endringerUtenKrav" class="ds-label" data-weight="regular">
+					Databasen må <b>ikke</b> følge økonomireglementet/arkivforskrifta, men overfør endringslogger
+					(DML, DCL og DDL) til GAAL
+				</label>
 			</ds-field>
 			<ds-field class="ds-field">
 				<input
@@ -125,17 +125,19 @@
 					name="loggingLeseoperasjoner"
 					value="true"
 				/>
-				<label for="loggingLeseoperasjoner" class="ds-label" data-weight="regular"
-					>Overfør SELECT-logger til naisteamets default log bucket</label
-				>
+				<label for="loggingLeseoperasjoner" class="ds-label" data-weight="regular">
+					Overfør SELECT-logger til naisteamets default log bucket
+				</label>
 			</ds-field>
 		</fieldset>
 
 		<div class="ds-alert" data-color="info" style="margin-bottom:var(--ds-size-5);">
 			Pga. en bug i GCP, kan vi ikke sette riktig tid i logTime-feltet når vi overfører loggene fra
 			tidligere i 2026 som er eldre enn 30 dager. Riktig tid for SQL-kjøringen står i råloggene i <a
-				href="https://console.cloud.google.com/logs">GCP Logs Explorer</a
+				href="https://console.cloud.google.com/logs"
 			>
+				GCP Logs Explorer
+			</a>
 			(gå via <a href="https://audit-approval.iap.nav.cloud.nais.io">GAAL</a> for å se i 2 års-log bucket'en).
 		</div>
 		<fieldset class="ds-fieldset" style="margin-bottom:1.5rem;">
@@ -148,10 +150,10 @@
 					name="coldStorageInsteadOfBackfill"
 					value="true"
 				/>
-				<label for="coldStorageInsteadOfBackfill" class="ds-label" data-weight="regular"
-					>Overfør manuelt logger fra tidligere i 2026 rett til kald-arkivet ved oppretting, ikke
-					til GAAL</label
-				>
+				<label for="coldStorageInsteadOfBackfill" class="ds-label" data-weight="regular">
+					Overfør manuelt logger fra tidligere i 2026 rett til kald-arkivet ved oppretting, ikke til
+					GAAL
+				</label>
 			</ds-field>
 		</fieldset>
 

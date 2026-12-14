@@ -2,8 +2,9 @@
 </script>
 
 <nav class="nav-bar">
-	<a rel="noreferrer" href="/" class="ds-button" data-variant="tertiary" data-size="lg">Loggkamel</a
-	>
+	<a rel="noreferrer" href="/" class="ds-button" data-variant="tertiary" data-size="lg">
+		Loggkamel
+	</a>
 	<div class="nav-bar-inner" aria-label="Side-navigasjon">
 		<div class="nav-bar-inner">
 			<a
@@ -11,15 +12,19 @@
 				href="/all-tasks"
 				class="ds-button"
 				data-variant="tertiary"
-				data-color="neutral">Alle registreringer</a
+				data-color="neutral"
 			>
+				Alle registreringer
+			</a>
 			<a
 				rel="noreferrer"
 				href="/about"
 				class="ds-button"
 				data-variant="tertiary"
-				data-color="neutral">Om loggkamel</a
+				data-color="neutral"
 			>
+				Om loggkamel
+			</a>
 		</div>
 		<a rel="noreferrer" href="/register" class="ds-button">Registrer database</a>
 	</div>
@@ -28,9 +33,9 @@
 		<div>
 			<a class="ds-button" data-variant="tertiary" href="/all-tasks">Alle registreringer</a>
 			<a class="ds-button" data-variant="tertiary" href="/register">Registrer database</a>
-			<a class="ds-button" data-variant="tertiary" href="/about" data-sveltekit-preload-data
-				>Om loggkamel</a
-			>
+			<a class="ds-button" data-variant="tertiary" href="/about" data-sveltekit-preload-data>
+				Om loggkamel
+			</a>
 		</div>
 	</details>
 </nav>
