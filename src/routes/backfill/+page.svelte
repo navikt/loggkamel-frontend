@@ -121,8 +121,9 @@
 													{:else}
 														<span
 															data-testid={`backfill-no-actions-${task.teknologi}-${task.dbname}`}
-															>No actions available</span
 														>
+															No actions available
+														</span>
 													{/if}
 												</div>
 											</td>

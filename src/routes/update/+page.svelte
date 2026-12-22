@@ -61,10 +61,10 @@
 							if (okonomi) endringerUtenKrav = false;
 						}}
 					/>
-					<label for="okonomi" class="ds-label" data-weight="regular"
-						>Databasen er et økonomi- eller hjelpesystem, så overfør endringslogger (DML, DCL og
-						DDL) til GAAL</label
-					>
+					<label for="okonomi" class="ds-label" data-weight="regular">
+						Databasen er et økonomi- eller hjelpesystem, så overfør endringslogger (DML, DCL og DDL)
+						til GAAL
+					</label>
 				</ds-field>
 				<ds-field class="ds-field">
 					<input
@@ -80,10 +80,10 @@
 							if (arkivforskrift) endringerUtenKrav = false;
 						}}
 					/>
-					<label for="arkivforskrift" class="ds-label" data-weight="regular"
-						>Databasen skal forvaltes som arkiv etter arkivforskrifta § 5, så overfør endringslogger
-						(DML, DCL og DDL) til GAAL</label
-					>
+					<label for="arkivforskrift" class="ds-label" data-weight="regular">
+						Databasen skal forvaltes som arkiv etter arkivforskrifta § 5, så overfør endringslogger
+						(DML, DCL og DDL) til GAAL
+					</label>
 				</ds-field>
 				<ds-field class="ds-field">
 					<input
@@ -102,10 +102,10 @@
 							}
 						}}
 					/>
-					<label for="endringerUtenKrav" class="ds-label" data-weight="regular"
-						>Databasen må <b>ikke</b> følge økonomireglementet/arkivforskrifta, men overfør endringslogger
-						(DML, DCL og DDL) til GAAL</label
-					>
+					<label for="endringerUtenKrav" class="ds-label" data-weight="regular">
+						Databasen må <b>ikke</b> følge økonomireglementet/arkivforskrifta, men overfør endringslogger
+						(DML, DCL og DDL) til GAAL
+					</label>
 				</ds-field>
 				<ds-field class="ds-field">
 					<input
@@ -116,9 +116,9 @@
 						value="true"
 						checked={data.task.loggingLeseoperasjoner}
 					/>
-					<label for="loggingLeseoperasjoner" class="ds-label" data-weight="regular"
-						>Overfør SELECT-logger til naisteamets default log bucket</label
-					>
+					<label for="loggingLeseoperasjoner" class="ds-label" data-weight="regular">
+						Overfør SELECT-logger til naisteamets default log bucket
+					</label>
 				</ds-field>
 			</fieldset>
 
@@ -141,10 +141,10 @@
 							value="true"
 							checked={data.task.backfill === 'cold-storage-requested'}
 						/>
-						<label for="coldStorageInsteadOfBackfill" class="ds-label" data-weight="regular"
-							>Overfør manuelt logger fra tidligere i 2026 rett til kald-arkivet ved oppretting,
-							ikke til GAAL</label
-						>
+						<label for="coldStorageInsteadOfBackfill" class="ds-label" data-weight="regular">
+							Overfør manuelt logger fra tidligere i 2026 rett til kald-arkivet ved oppretting, ikke
+							til GAAL
+						</label>
 					</ds-field>
 				</fieldset>
 			{:else}
@@ -160,9 +160,9 @@
 	{:else}
 		<h1 class="ds-heading" data-size="xl" style="margin-bottom:var(--ds-size-4)">Oppdater task</h1>
 		<p>
-			Du kan bare oppdatere tasks på dine naisteam, trykk på "Endre" for tasken på <a href="/"
-				>landingssiden</a
-			>.
+			Du kan bare oppdatere tasks på dine naisteam, trykk på "Endre" for tasken på <a href="/">
+				landingssiden
+			</a>.
 		</p>
 	{/if}
 </div>

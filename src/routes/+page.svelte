@@ -119,8 +119,10 @@
 								id="row-link"
 								href={`/update?teknologi=${encodeURIComponent(row.teknologi)}&dbname=${encodeURIComponent(row.dbname)}`}
 								target="_blank"
-								rel="noopener noreferrer">Endre</a
+								rel="noopener noreferrer"
 							>
+								Endre
+							</a>
 						</td>
 					</tr>
 				{/each}
@@ -142,9 +144,9 @@
 		Leselogger (SELECT) overføres
 	</p>
 	<p>
-		<span class="ds-tag" data-variant="default" data-color="neutral" style="margin-right: 0.5rem;"
-			>Ingen</span
-		>
+		<span class="ds-tag" data-variant="default" data-color="neutral" style="margin-right: 0.5rem;">
+			Ingen
+		</span>
 		Tasks slettet eller registrert uten tasks (så loggkamel kan ignorere loggene).
 	</p>
 
@@ -154,17 +156,19 @@
 		Databasen er et økonomi- eller hjelpesystem i henhold til (<a
 			href="https://etterlevelse.ansatt.nav.no/krav/125/2"
 			target="_blank"
-			rel="noopener noreferrer">etterlevelseskrav 125</a
-		>)
+			rel="noopener noreferrer"
+		>
+			etterlevelseskrav 125
+		</a>)
 	</p>
 	<p>
 		<span class="ds-tag" style="margin-right: 0.5rem;">arkivforskrift</span>
 		Databasen er underlagt arkivforskrifta § 5
 	</p>
 	<p>
-		<span class="ds-tag" data-variant="default" data-color="neutral" style="margin-right: 0.5rem;"
-			>Ingen</span
-		>
+		<span class="ds-tag" data-variant="default" data-color="neutral" style="margin-right: 0.5rem;">
+			Ingen
+		</span>
 		Tasks har ingen spesifikke lovkrav som gjelder. De kan fortsatt være overført til loggbucketen.
 	</p>
 </div>
